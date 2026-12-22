@@ -1,0 +1,22 @@
+{%extends "pages/base.html"%}
+
+{%block title%}Contact Us|ElimuRise Hub {%endblock%}
+
+{%block content%}
+   <section class="card">
+        <h1>Contact Us</h1>
+        <p>
+            Get in touch with ElimuRise Hub. Email:kelvininncent841@gmail.com. 
+            Telephone:0112855184.
+        </p>
+            </section>
+    <section class="card">
+        <h2>Send us a message</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{form.as_p}}
+            <button type="submit" class="button">Send message</button>
+        </form>
+    </section>       
+    
+   {%endblock%}

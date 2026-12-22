@@ -1,0 +1,47 @@
+{% extends "pages/base.html"%}
+
+{% block title %}Academy|ElimuRise Hubb{% endblock %}
+
+{% block content %}
+
+  <section class="card">
+        <h1>ElimuRise Academy</h1>
+        <p>
+            Learn computer studies,programming,
+            web development and digital skills,with lessons,tutorials and
+            quizzes designed for practical learning.
+        </p>
+            </section>
+            <section class="card">
+                <h2>Our Courses</h2>
+                <ul>
+                    <li>Computer studies</li>
+                    <li>Programming and web development</li>
+                    <li>Digital literacy</li>
+                    <li>Business and entrepreneurship</li>
+                </ul>
+            </section>
+            <section class="card">
+                <h2>Start Learning</h2>
+                <a href="{% url 'home'%}" class="button">Back to Home</a>
+            </section>
+
+            <section class="card">
+                <h2>Search courses</h2>
+                <form method=""action="{% url 'academy'%}">
+                    <input type="search"name="q"value="{{query}}"placeholder="Type a course title">
+                    <button type="submit"class="button">Search</button>
+                </form>
+            </section>
+            
+            <section class="card">
+                <h2>Our Courses from the Database</h2>
+                <ul>
+                    {% for course in courses %}
+                     <li><a href="{% url 'course_detail' course.id %}"><strong>{{ course.title }}</strong></a>: {{ course.description }}</li>
+                    {% empty %}
+                    <li>No courses have been added yet.</li>
+                    {% endfor %}
+                </ul>
+            </section>
+   {%endblock%}

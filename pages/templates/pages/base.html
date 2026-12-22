@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}ElimuRise Hub{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="{%static 'style.css'%}">
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About Us</a>
+        <a href="/academy/">Academy</a>
+        <a href="/media/">Media</a>
+        <a href="/opportunities/">Opportunities</a>
+        <a href="/elimu-cares/">Elimu Cares</a>
+        <a href="/contact/">Contact Us</a>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ElimuRise Hub. Learn. Create. Share. Uplift.</p>
+    </footer>
+
+</body>
+</html>

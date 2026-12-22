@@ -1,0 +1,72 @@
+{% extends "pages/base.html" %}
+
+{% load static %}
+
+{% block title %}Home | ElimuRise Hub{% endblock %}
+
+{% block content %}
+   <section class="hero"
+     <h1>Welcome to ElimuRise Hub</h1> 
+     <p>Learn.Create.Share.Uplift</p> 
+     
+     <a href="academy.html"class="button">Explore courses</a>
+    </section>
+    <section class="card">
+        <img src="{% static 'Images/africanstudents.jpg'%}" alt="Students learning together at ElimuRise Hub">
+     <p>Welcome to ElimuRise Hub,a platform dedicated to education,digital innovation,creativity and community empowerment.</p>
+     <p>Our mission is to empower individuals through knowledge,technology and opportunities while making a positive difference in the society.</p>
+    </section>
+     <P>Explore more opportunities and learning resources.</P>
+     <a href="https://www.youtube.com/">Visit Youtube</a>
+     <section class="card">
+        <div class="image-row">
+     <h2>Learning Together,Growing Together</h2>
+     <img src="{%static 'Images/students.jpg'%}"alt="Students Learning Together">
+     <img src="{%static 'Images/africanstudents.jpg'%}"alt="Educational Learning Activities">
+        </div>
+     </section class="card">
+     <h2>Start Your Learning Journey</h2>
+    <button class="button">Explore Courses</button>
+    <button class="button">Watch Our Vlogs</button>
+    </section>
+    <h2>What We Offer</h2>
+    <ul>
+        <li>Online Education</li>
+        <li>Digital Skills Training</li>
+        <li>Vlogs and Media</li>
+        <li>Scholarship Opportunities</li>
+        <li>Community Empowerment</li>
+    </ul>
+    <h2>How To Get Started</h2>
+    <ol>
+        <li>Visit Elimu Hub.</li>
+        <li>Explore Our Educational Programmes.</li>
+        <li>Select Your Preferred Course.</li>
+        <li>Register for an account.</li>
+        <li>Begin you learning journey.</li>
+    </ol>
+
+    <section class="card">
+        <h2>Our Programmes</h2>
+        <p>
+            Explore what ElimuRise Hub offers
+        </p>
+        <p>
+            <a href="academy.html">Academy</a>for lessons and tutorials.
+        </p>
+        <p>
+            <a href="media.html">Media</a>for vlogs,videos and articles.
+        </p>
+        <p>
+            <a href="opportunities.html">Opportunities</a>for scholarships and internships.
+        </p>
+    </section>
+    <section class="card">
+        <h2>Search ElimuRise Hub</h2>
+        <form action ="#"method="get">
+            <input type="search"name="q"placeholder="What would you like to learn?">
+            <button type="submit" class="button">Search</button>
+        </form>
+    </section>
+
+{% endblock %}

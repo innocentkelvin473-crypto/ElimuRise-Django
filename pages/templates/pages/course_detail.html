@@ -1,0 +1,9 @@
+{% extends "pages/base.html" %}
+{% block title %}{{course.title}}|ElimuRise Hub{% endblock %}
+{% block content %}
+  <section class="card">
+    <h1>{{course.title}}</h1>
+    <p>{{course.description}}</p>
+    <a href="{% url 'academy'%}" class="button">Bacl to all courses</a>
+  </section>
+  {% endblock %}
