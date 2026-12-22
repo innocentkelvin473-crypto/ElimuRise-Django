@@ -9,7 +9,7 @@
      <h1>Welcome to ElimuRise Hub</h1> 
      <p>Learn.Create.Share.Uplift</p> 
      
-     <a href="academy.html"class="button">Explore courses</a>
+     <a href="{% url 'academy'%}"class="button">Explore courses</a>
     </section>
     <section class="card">
         <img src="{% static 'Images/africanstudents.jpg'%}" alt="Students learning together at ElimuRise Hub">
@@ -52,13 +52,13 @@
             Explore what ElimuRise Hub offers
         </p>
         <p>
-            <a href="academy.html">Academy</a>for lessons and tutorials.
+            <a href="{% url 'academy'%}">Academy</a>for lessons and tutorials.
         </p>
         <p>
-            <a href="media.html">Media</a>for vlogs,videos and articles.
+            <a href="{% url 'media'%}">Media</a>for vlogs,videos and articles.
         </p>
         <p>
-            <a href="opportunities.html">Opportunities</a>for scholarships and internships.
+            <a href="{% url 'opportunities'%}">Opportunities</a>for scholarships and internships.
         </p>
     </section>
     <section class="card">
